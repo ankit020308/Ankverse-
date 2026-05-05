@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -m py_compile ingestion/camera.py ingestion/pipeline.py core/config.py main.py)",
+      "Bash(chmod +x /Users/minorproject/Desktop/ANKVERSE/scripts/*.sh)",
+      "Bash(python3 -m py_compile /Users/minorproject/Desktop/ANKVERSE/ingestion/notes.py /Users/minorproject/Desktop/ANKVERSE/scripts/query_memory.py /Users/minorproject/Desktop/ANKVERSE/scripts/daily_review.py /Users/minorproject/Desktop/ANKVERSE/interface/daemon.py /Users/minorproject/Desktop/ANKVERSE/interface/cli.py /Users/minorproject/Desktop/ANKVERSE/core/brain.py /Users/minorproject/Desktop/ANKVERSE/core/config.py /Users/minorproject/Desktop/ANKVERSE/ingestion/pipeline.py /Users/minorproject/Desktop/ANKVERSE/main.py)"
+    ]
+  }
+}

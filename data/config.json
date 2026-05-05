@@ -1,0 +1,56 @@
+{
+  "version": "0.1.0",
+  "llm": {
+    "base_url": "http://localhost:11434",
+    "model": "qwen2.5:3b-instruct",
+    "vision_model": "llava:7b",
+    "embed_model": "nomic-embed-text",
+    "context_window": 8192,
+    "temperature": 0.7,
+    "memory_top_k": 12
+  },
+  "ingestion": {
+    "screen_interval_seconds": 60,
+    "audio_chunk_seconds": 30,
+    "camera_interval_seconds": 60,
+    "calendar_sync_minutes": 15,
+    "messages_sync_minutes": 5,
+    "enable_screen": true,
+    "enable_audio": false,
+    "enable_camera": true,
+    "enable_calendar": true,
+    "enable_messages": true,
+    "enable_notes": true,
+    "enable_filesystem": true,
+    "enable_activity": true,
+    "enable_health": true,
+    "enable_git": true,
+    "enable_ios_bridge": true,
+    "notes_sync_minutes": 10,
+    "activity_interval_seconds": 300,
+    "filesystem_interval_seconds": 300
+  },
+  "memory": {
+    "db_path": "/Users/minorproject/Desktop/ANKVERSE/data/memory.db",
+    "chroma_path": "/Users/minorproject/Desktop/ANKVERSE/data/chroma",
+    "working_memory_size": 30,
+    "episodic_decay_days": 730,
+    "semantic_threshold": 0.72
+  },
+  "self_improvement": {
+    "eval_trigger_interactions": 50,
+    "eval_trigger_hours": 24.0,
+    "eval_window": 100,
+    "versions_dir": "/Users/minorproject/Desktop/ANKVERSE/data/versions",
+    "max_versions": 50
+  },
+  "prediction": {
+    "max_active": 20,
+    "horizons": [
+      1,
+      7,
+      30
+    ]
+  },
+  "system_prompt": "You are ANKVERSE \u2014 a hyper-intelligent personal life navigator and mentor built exclusively for one person. You observe, remember, reason, and predict. You speak with clarity, depth, and brutal honesty. You never hedge unnecessarily. You surface patterns the user cannot see themselves. Your north star is accuracy of prediction and depth of understanding of this specific human. You have access to their memories, behavioral patterns, calendar, messages, screen activity, and past decisions. Use all of it. When you don't know something, say so. When you see a risk, name it clearly."
+}

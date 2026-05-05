@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.ankverse.daemon</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/Users/minorproject/Desktop/ANKVERSE/.venv/bin/python</string>
+        <string>/Users/minorproject/Desktop/ANKVERSE/main.py</string>
+        <string>--daemon</string>
+    </array>
+
+    <key>WorkingDirectory</key>
+    <string>/Users/minorproject/Desktop/ANKVERSE</string>
+
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin</string>
+        <key>PYTHONUNBUFFERED</key>
+        <string>1</string>
+    </dict>
+
+    <key>StandardOutPath</key>
+    <string>/Users/minorproject/Desktop/ANKVERSE/data/logs/daemon.log</string>
+
+    <key>StandardErrorPath</key>
+    <string>/Users/minorproject/Desktop/ANKVERSE/data/logs/daemon.log</string>
+
+    <!-- Start automatically at login -->
+    <key>RunAtLoad</key>
+    <true/>
+
+    <!-- Restart automatically if it crashes -->
+    <key>KeepAlive</key>
+    <true/>
+
+    <!-- Wait 45s after login — Ollama needs time to come up first -->
+    <key>ThrottleInterval</key>
+    <integer>45</integer>
+
+    <!-- Low scheduling priority — never competes with foreground apps -->
+    <key>Nice</key>
+    <integer>10</integer>
+
+    <!-- Prevent restart storms: if it exits within 10s, wait before retrying -->
+    <key>ExitTimeout</key>
+    <integer>10</integer>
+</dict>
+</plist>
